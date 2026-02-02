@@ -1,5 +1,6 @@
-const userDetails = async ( {params}: {params: Promise<{ id: string}>} ) => {
+const userDetails = async ( {params} : {params: Promise<{id: string}>} ) => {
   const { id } = await params
+
   return (
     <div>
       <h1>Showing their respective user = #{ id }</h1>

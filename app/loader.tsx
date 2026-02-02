@@ -1,6 +1,6 @@
 const Loader = () => {
   return (
-    <div>Loader</div>
+    <div>The Loader thats not even loading T THE MOMENT</div>
   )
 }
 

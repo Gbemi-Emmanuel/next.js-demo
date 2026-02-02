@@ -3,7 +3,10 @@ const page = () => {
   throw new Error('not found');
 
   return (
-    <div>page</div>
+    <main>
+        <div>page</div>
+    </main>
+
   )
 }
 

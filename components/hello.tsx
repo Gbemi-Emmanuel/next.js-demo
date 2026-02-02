@@ -2,7 +2,7 @@
 
 const Hello = () => {
   return (
-    <div>hello</div>
+    <div>Hello World</div>
   )
 }
 

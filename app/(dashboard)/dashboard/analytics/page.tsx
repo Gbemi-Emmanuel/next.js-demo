@@ -1,7 +1,7 @@
 const Analytics = () => {
     
   return (
-    <div>Analytics</div>
+    <div>This page is for Analytics</div>
   )
 }
 
